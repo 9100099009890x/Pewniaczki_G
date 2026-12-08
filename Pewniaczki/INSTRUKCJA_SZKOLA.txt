@@ -1,0 +1,12 @@
+PEWNIACZKI v4 - SZKOLA / NOWY KOMPUTER
+
+1. Zainstaluj XAMPP i uruchom MySQL w XAMPP Control Panel.
+2. Rozpakuj folder projektu w dowolnym miejscu.
+3. Kliknij START_PEWNIACZKI.bat (nie trzeba Node.js ani npm).
+4. Po automatycznym utworzeniu bazy otworz http://127.0.0.1:8088.
+5. Haslo admina: private\ADMIN_PIERWSZE_LOGOWANIE.txt
+6. Mozesz takze kliknac Rejestracja i zalozyc nowe konto.
+
+Przy kolejnym wlaczeniu wystarczy wlaczyc XAMPP MySQL i ponownie uruchomic BAT.
+Nie otwieraj osobno pliku public\index.html.
+Wiecej informacji w README.md.
